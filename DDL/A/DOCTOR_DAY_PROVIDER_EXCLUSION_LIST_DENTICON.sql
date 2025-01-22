@@ -1,0 +1,18 @@
+/*
+
+Created By: Rob Lamb
+Created Date: 2025-01-22
+
+*/
+
+
+CREATE VIEW A.DOCTOR_DAY_PROVIDER_EXCLUSION_LIST_DENTICON AS
+
+SELECT [PGID]
+      ,[PROVIDERID]
+      ,[Provider_Name]
+      ,[Exclude_Ind]
+  FROM [T].[DOCTOR_DAY_PROVIDER_EXCLUSION_LIST_DENTICON]
+
+GO
+
