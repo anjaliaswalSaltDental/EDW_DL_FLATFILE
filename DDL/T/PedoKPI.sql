@@ -9,7 +9,7 @@ GO
 
 
 CREATE TABLE [T].[PedoKPI](
-	[GL] [nvarchar](50) NOT NULL,
+	[GL] [nvarchar](100) NOT NULL,
 	[Sage_ID] [smallint] NOT NULL,
 	[Brand] [nvarchar](50) NOT NULL,
 	[Practice] [nvarchar](50) NOT NULL,
